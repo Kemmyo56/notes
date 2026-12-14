@@ -1,0 +1,14 @@
+extends: default
+configuration:
+  pageTitle: "Kemmyoの研究ノート"
+  locale: "ja-JP"
+  baseUrl: kemmyo56.github.io/notes
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - README.md
+  theme:
+    typography:
+      header: Noto Sans JP
+      body: Noto Sans JP
