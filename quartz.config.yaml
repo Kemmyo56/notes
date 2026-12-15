@@ -1,6 +1,6 @@
 extends: default
 configuration:
-  pageTitle: "Kemmyoの研究ノート"
+  pageTitle: "kemmyo56's notes"
   locale: "ja-JP"
   baseUrl: kemmyo56.github.io/notes
   ignorePatterns:
